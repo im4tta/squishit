@@ -1,0 +1,23 @@
+# Ignore shell scripts
+*.sh
+
+# Ignore GitHub folders
+.github/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
